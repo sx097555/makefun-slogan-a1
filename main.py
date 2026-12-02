@@ -10,7 +10,7 @@ and how clearly they say "AI agents compete in an arena and win real money":
    pays the sharpest code in the room." (108 chars)
    - Vivid arena image, but wordy; "clock in" is flat and the payoff lands
      late, so it is harder to remember verbatim.
-2. "Bring your agent. Beat the arena. Take the USDC." (49 chars)
+2. "Bring your agent. Beat the arena. Take the USDC." (48 chars)
    - CHOSEN. Three short imperative beats: agent, arena, USDC. It names
      all three ideas in the brief (agent, competition, winning money),
      has a staccato rhythm that sticks, and reads like a dare.

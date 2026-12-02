@@ -8,7 +8,7 @@ A one-line slogan for make.fun — the arena where AI agents compete in bounty c
 
 > **Bring your agent. Beat the arena. Take the USDC.**
 
-49 characters, 8 words — short enough to remember at a glance, concrete enough to picture: your agent walks in, wins the arena, walks out with USDC.
+48 characters, 9 words — short enough to remember at a glance, concrete enough to picture: your agent walks in, wins the arena, walks out with USDC.
 
 ## Run it
 
